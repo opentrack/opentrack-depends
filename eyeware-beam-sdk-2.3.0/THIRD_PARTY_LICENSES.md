@@ -1,0 +1,122 @@
+# Third Party Licenses
+
+This document lists the third-party software components used by the Beam Eye Tracker SDK, along with their respective versions, licenses, and required attributions.
+
+# Part 1: Summary of Third-Party Components
+
+## libsodium v1.0.20
+
+    Copyright (c) 2013-2024
+    Frank Denis <j at pureftpd dot org>
+
+    - License: ISC License
+    - Source Code: https://github.com/jedisct1/libsodium
+
+## ZeroMQ (libzmq) v4.3.5
+
+    Copyright (c) 2007-2024 The ZeroMQ Authors
+
+    - License: Mozilla Public License 2.0 (MPL-2.0)
+    - Source Code: https://github.com/zeromq/libzmq
+
+## cppzmq v4.10.0
+
+    Copyright (c) 2016-2024 The ZeroMQ Authors
+
+    - License: MIT License
+    - Source Code: https://github.com/zeromq/cppzmq
+
+## utfcpp v4.0.6
+
+    Copyright (c) 2006-2024 Nemanja Trifunovic
+
+    - License: Boost Software License 1.0
+    - Source Code: https://github.com/nemtrif/utfcpp
+
+## Protocol Buffers (protobuf) v21.12
+
+    Copyright (c) 2008 Google Inc. All rights reserved.
+
+    - License: BSD 3-Clause License
+    - Source Code: https://github.com/protocolbuffers/protobuf
+
+## Eigen v3.4.0
+
+    Copyright (c) 2006-2024 Eigen Authors
+
+    - License: Mozilla Public License 2.0 (MPL-2.0)
+    - Source Code: https://gitlab.com/libeigen/eigen
+
+## pybind11 v3.0.4
+
+    Copyright (c) 2016 Wenzel Jakob <wenzel.jakob@epfl.ch>, All rights reserved.
+
+    - License: BSD 3-Clause License
+    - Source Code: https://github.com/pybind/pybind11
+
+## nlohmann/json v3.11.3
+
+    Copyright (c) 2013-2024 Niels Lohmann
+
+    - License: MIT License
+    - Source Code: https://github.com/nlohmann/json
+
+## Microsoft Visual C++ Runtime
+
+    The Microsoft Visual C++ Runtime libraries are redistributable components from Microsoft.
+
+    For detailed redistribution terms and conditions, please refer to:
+    - Redistribution Guidelines: https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files
+
+# Part 2: Detailed License Information
+
+## ISC License (libsodium)
+
+Copyright (c) 2013-2025
+Frank Denis `<j at pureftpd dot org>`
+
+Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+## Mozilla Public License 2.0 (ZeroMQ, Eigen)
+
+This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+If a copy of the MPL was not distributed with this file, you can obtain one at https://mozilla.org/MPL/2.0/.
+
+For the complete license text, see: https://www.mozilla.org/en-US/MPL/2.0/
+
+## MIT License (cppzmq, nlohmann/json)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## Boost Software License 1.0 (utfcpp)
+
+Boost Software License - Version 1.0 - August 17th, 2003
+
+Permission is hereby granted, free of charge, to any person or organization obtaining a copy of the software and accompanying documentation covered by this license (the "Software") to use, reproduce, display, distribute, execute, and transmit the Software, and to prepare derivative works of the
+Software, and to permit third-parties to whom the Software is furnished to do so, all subject to the following:
+
+The copyright notices in the Software and this entire statement, including the above license grant, this restriction and the following disclaimer, must be included in all copies of the Software, in whole or in part, and all derivative works of the Software, unless such copies or derivative works are solely in the form of machine-executable object code generated by a source language processor.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## BSD 3-Clause License (Protocol Buffers, pybind11)
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---
+
+Note: This document is for informational purposes only. For the most up-to-date and complete license text of each component, please refer to the respective source code repositories and documentation.
